@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">EMBER — Strength &amp; Muay Thai Club</title>
+  <meta name="description" content="EMBER is a strength, Muay Thai and conditioning club. Choose your coach and membership, then leave a request." data-i18n-attr="content:meta.description">
+  <meta name="theme-color" content="#14110F">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF5A1F'/%3E%3Cpath d='M12 7h14l-3 5H9zM10 14h11l-3 5H7zM8 21h14l-3 5H5z' fill='%2314110F'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Kanit:ital,wght@0,500;0,600;1,600;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.500z" fill="currentColor"/></symbol>
+    <symbol id="i-logo" viewBox="0 0 32 32"><path d="M13 4h17l-4 7H9zM9.5 12.5h13l-4 7h-13zM6 21h17l-4 7H2z" fill="currentColor"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M3 9a13 13 0 0 1 18 0M6.5 13a8 8 0 0 1 11 0M10 16.8a3 3 0 0 1 4 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="20" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-shower" viewBox="0 0 24 24"><path d="M5 21V6a3 3 0 0 1 6 0M8 10h8a4 4 0 0 0-8 0zM9.500 14v.5M12.500 14v.5M15.500 14v.5M10 17.500v.5M14 17.500v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><path d="M6 11h12a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-8a1 1 0 0 1 1-1zM8 11V8a4 4 0 0 1 8 0v3M12 15v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-heat" viewBox="0 0 24 24"><path d="M7 14c-2-3 2-5 0-9M12 14c-2-3 2-5 0-9M17 14c-2-3 2-5 0-9M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-park" viewBox="0 0 24 24"><path d="M5 3h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9.500 17V7h3.500a3 3 0 0 1 0 6H9.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-shake" viewBox="0 0 24 24"><path d="M7 8h10l-1.200 12a1 1 0 0 1-1 .9H9.200a1 1 0 0 1-1-.9zM6 8h12M10 8l1-5h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main" data-i18n="a11y.skip">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#top" aria-label="EMBER">
+      <svg aria-hidden="true"><use href="#i-logo"/></svg>
+      <span>EMBER</span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Main" data-i18n-attr="aria-label:a11y.mainNav">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#trainers" data-i18n="nav.trainers">Trainers</a>
+      <a href="#plans" data-i18n="nav.plans">Membership</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="nav__side">
+      <div class="lang" role="group" aria-label="Language" data-i18n-attr="aria-label:a11y.language">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="th" lang="th" aria-pressed="false">ไทย</button>
+      </div>
+      <a class="btn btn--cream btn--sm nav__cta" href="#contact" data-i18n="nav.join">Join now</a>
+      <button class="burger" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menu" data-i18n-attr="aria-label:a11y.menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="pill pill--live" data-i18n="hero.badge">Open daily 06:00 – 23:00</p>
+          <h1 class="hero__title">
+            <span data-i18n="hero.title1">Start the fire.</span>
+            <em data-i18n="hero.title2">Keep it burning.</em>
+          </h1>
+          <p class="hero__lead" data-i18n="hero.lead">A strength, Muay Thai and conditioning club with coaches who remember your name and your goal.</p>
+          <div class="hero__actions">
+            <a class="btn btn--ember" href="#contact" data-pick-plan="trial">
+              <span data-i18n="hero.ctaTrial">Get a free day</span>
+              <i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i>
+            </a>
+            <a class="btn btn--ghost" href="#plans" data-i18n="hero.ctaPlans">See memberships</a>
+          </div>
+          <dl class="stats">
+            <div><dt data-i18n="hero.stat1">members training</dt><dd>800+</dd></div>
+            <div><dt data-i18n="hero.stat2">classes a week</dt><dd>40</dd></div>
+            <div><dt data-i18n="hero.stat3">personal coaches</dt><dd>6</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__photo">
+            <img src="assets/img/hero.jpg" width="1200" height="1800" alt="Athlete in headphones next to a dumbbell rack" data-i18n-attr="alt:alt.hero" fetchpriority="high">
+          </div>
+          <div class="chip">
+            <span data-i18n="hero.nextLabel">Next class</span>
+            <strong data-i18n="hero.nextValue">Muay Thai · 18:00</strong>
+          </div>
+          <a class="trial" href="#contact" data-pick-plan="trial">
+            <i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i>
+            <strong data-i18n="hero.trialTitle">First day is on us</strong>
+            <span data-i18n="hero.trialText">Leave your number or email and we will set it up</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="ticker-wrap">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track">
+          <ul>
+            <li data-i18n="disc.strength">Strength</li><li data-i18n="disc.muaythai">Muay Thai</li><li data-i18n="disc.hiit">HIIT</li><li data-i18n="disc.yoga">Yoga</li><li data-i18n="disc.cardio">Cardio</li><li data-i18n="disc.personal">Personal training</li>
+          </ul>
+          <ul>
+            <li data-i18n="disc.strength">Strength</li><li data-i18n="disc.muaythai">Muay Thai</li><li data-i18n="disc.hiit">HIIT</li><li data-i18n="disc.yoga">Yoga</li><li data-i18n="disc.cardio">Cardio</li><li data-i18n="disc.personal">Personal training</li>
+          </ul>
+          <ul>
+            <li data-i18n="disc.strength">Strength</li><li data-i18n="disc.muaythai">Muay Thai</li><li data-i18n="disc.hiit">HIIT</li><li data-i18n="disc.yoga">Yoga</li><li data-i18n="disc.cardio">Cardio</li><li data-i18n="disc.personal">Personal training</li>
+          </ul>
+        </div>
+      </div>
+      <button class="ticker-toggle" type="button" aria-pressed="false" aria-label="Pause moving text" data-i18n-attr="aria-label:a11y.pauseTicker">
+        <svg class="i-pause" aria-hidden="true"><use href="#i-pause"/></svg><svg class="i-play" aria-hidden="true"><use href="#i-play"/></svg>
+      </button>
+    </div>
+
+    <!-- Services -->
+    <section class="section section--cream" id="services">
+      <div class="wrap">
+        <header class="head" data-reveal>
+          <p class="tag" data-i18n="services.tag">Services</p>
+          <h2 data-i18n="services.title">Six ways to get stronger</h2>
+          <p data-i18n="services.lead">All group classes are included in every membership. Pick one direction or mix them through the week.</p>
+        </header>
+
+        <div class="bento">
+          <article class="card card--photo card--strength" data-reveal>
+            <img src="assets/img/svc-strength.jpg" width="1100" height="1652" loading="lazy" alt="Free weight zone with benches and barbells" data-i18n-attr="alt:alt.strength">
+            <div class="card__body">
+              <h3 id="svc-strength" data-i18n="disc.strength">Strength</h3>
+              <p data-i18n="services.strength">Racks, platforms and dumbbells up to 50 kg. Technique first, then weight.</p>
+              <a class="card__link" aria-describedby="svc-strength" href="#trainers" data-pick-filter="strength"><span data-i18n="services.coaches">Meet the coaches</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card card--photo card--muay" data-reveal>
+            <img src="assets/img/svc-muaythai.jpg" width="1000" height="563" loading="lazy" alt="Muay Thai class practising kicks" data-i18n-attr="alt:alt.muaythai">
+            <div class="card__body">
+              <h3 id="svc-muay" data-i18n="disc.muaythai">Muay Thai</h3>
+              <p data-i18n="services.muaythai">Pad work, bags and clinch. Separate groups for first-timers and fighters.</p>
+              <a class="card__link" aria-describedby="svc-muay" href="#trainers" data-pick-filter="muaythai"><span data-i18n="services.coaches">Meet the coaches</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card card--photo card--hiit" data-reveal>
+            <img src="assets/img/svc-hiit.jpg" width="1000" height="563" loading="lazy" alt="Man training with battle ropes" data-i18n-attr="alt:alt.hiit">
+            <div class="card__body">
+              <h3 id="svc-hiit" data-i18n="disc.hiit">HIIT</h3>
+              <p data-i18n="services.hiit">45-minute intervals that burn calories and build endurance.</p>
+              <a class="card__link" aria-describedby="svc-hiit" href="#trainers" data-pick-filter="hiit"><span data-i18n="services.coaches">Meet the coaches</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card card--photo card--yoga" data-reveal>
+            <img src="assets/img/svc-yoga.jpg" width="900" height="720" loading="lazy" alt="Woman stretching during a yoga class" data-i18n-attr="alt:alt.yoga">
+            <div class="card__body">
+              <h3 id="svc-yoga" data-i18n="disc.yoga">Yoga</h3>
+              <p data-i18n="services.yoga">Mobility and recovery so your body keeps up with training.</p>
+              <a class="card__link" aria-describedby="svc-yoga" href="#trainers" data-pick-filter="yoga"><span data-i18n="services.coaches">Meet the coaches</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card card--photo card--cardio" data-reveal>
+            <img src="assets/img/svc-cardio.jpg" width="1100" height="733" loading="lazy" alt="Cardio zone with treadmills and bikes" data-i18n-attr="alt:alt.cardio">
+            <div class="card__body">
+              <h3 id="svc-cardio" data-i18n="disc.cardio">Cardio</h3>
+              <p data-i18n="services.cardio">Treadmills, bikes and ellipticals in an air-conditioned zone.</p>
+              <a class="card__link" aria-describedby="svc-cardio" href="#trainers" data-pick-filter="cardio"><span data-i18n="services.coaches">Meet the coaches</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="card card--ember card--personal" data-reveal>
+            <svg class="card__mark" aria-hidden="true"><use href="#i-logo"/></svg>
+            <div class="card__body">
+              <h3 id="svc-personal" data-i18n="disc.personal">Personal training</h3>
+              <p data-i18n="services.personal">A plan built around your goal, schedule and injuries. One coach, full attention.</p>
+              <a class="card__link" aria-describedby="svc-personal" href="#trainers" data-pick-filter="all"><span data-i18n="services.choose">Choose your coach</span><svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+          </article>
+        </div>
+
+        <ul class="amenities" data-reveal>
+          <li><svg aria-hidden="true"><use href="#i-wifi"/></svg><span data-i18n="amenity.wifi">Free Wi-Fi</span></li>
+          <li><svg aria-hidden="true"><use href="#i-shower"/></svg><span data-i18n="amenity.shower">Showers &amp; towels</span></li>
+          <li><svg aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="amenity.lockers">Lockers</span></li>
+          <li><svg aria-hidden="true"><use href="#i-heat"/></svg><span data-i18n="amenity.sauna">Sauna</span></li>
+          <li><svg aria-hidden="true"><use href="#i-park"/></svg><span data-i18n="amenity.parking">Parking</span></li>
+          <li><svg aria-hidden="true"><use href="#i-shake"/></svg><span data-i18n="amenity.bar">Protein bar</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Trainers -->
+    <section class="section section--dark" id="trainers">
+      <div class="wrap">
+        <header class="head" data-reveal>
+          <p class="tag" data-i18n="trainers.tag">Trainers</p>
+          <h2 data-i18n="trainers.title">Pick your coach</h2>
+          <p data-i18n="trainers.lead">Filter by direction and choose a coach. Your pick goes straight into the request form.</p>
+        </header>
+
+        <div class="filters" role="group" aria-label="Filter coaches" data-i18n-attr="aria-label:a11y.filter">
+          <button type="button" data-filter="all" aria-pressed="true" data-i18n="trainers.all">All</button>
+          <button type="button" data-filter="strength" aria-pressed="false" data-i18n="disc.strength">Strength</button>
+          <button type="button" data-filter="muaythai" aria-pressed="false" data-i18n="disc.muaythai">Muay Thai</button>
+          <button type="button" data-filter="hiit" aria-pressed="false" data-i18n="disc.hiit">HIIT</button>
+          <button type="button" data-filter="yoga" aria-pressed="false" data-i18n="disc.yoga">Yoga</button>
+          <button type="button" data-filter="cardio" aria-pressed="false" data-i18n="disc.cardio">Cardio</button>
+        </div>
+
+        <p class="sr-only" id="filter-status" role="status"></p>
+
+        <ul class="team">
+          <li class="coach" data-coach="jake" data-tags="strength">
+            <img src="assets/img/trainer-1.jpg" width="700" height="875" loading="lazy" alt="Jake Miller">
+            <p class="coach__exp" data-i18n="coach.jake.exp">8 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-jake">Jake Miller</h3>
+              <p data-i18n="coach.jake.role">Strength &amp; muscle gain</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-jake"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+          <li class="coach" data-coach="mia" data-tags="hiit strength">
+            <img src="assets/img/trainer-2.jpg" width="700" height="1050" loading="lazy" alt="Mia Carter">
+            <p class="coach__exp" data-i18n="coach.mia.exp">6 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-mia">Mia Carter</h3>
+              <p data-i18n="coach.mia.role">HIIT &amp; conditioning</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-mia"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+          <li class="coach" data-coach="arjun" data-tags="muaythai cardio">
+            <img src="assets/img/trainer-3.jpg" width="700" height="1049" loading="lazy" alt="Arjun Rai">
+            <p class="coach__exp" data-i18n="coach.arjun.exp">7 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-arjun">Arjun Rai</h3>
+              <p data-i18n="coach.arjun.role">Muay Thai &amp; boxing</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-arjun"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+          <li class="coach coach--wide" data-coach="nina" data-tags="yoga">
+            <img src="assets/img/trainer-4.jpg" width="800" height="533" loading="lazy" alt="Nina Rossi">
+            <p class="coach__exp" data-i18n="coach.nina.exp">10 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-nina">Nina Rossi</h3>
+              <p data-i18n="coach.nina.role">Yoga &amp; mobility</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-nina"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+          <li class="coach" data-coach="leo" data-tags="cardio hiit">
+            <img src="assets/img/trainer-5.jpg" width="700" height="1050" loading="lazy" alt="Leo Haddad">
+            <p class="coach__exp" data-i18n="coach.leo.exp">5 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-leo">Leo Haddad</h3>
+              <p data-i18n="coach.leo.role">Functional &amp; endurance</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-leo"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+          <li class="coach" data-coach="kira" data-tags="strength cardio">
+            <img src="assets/img/trainer-6.jpg" width="700" height="1050" loading="lazy" alt="Kira Lane">
+            <p class="coach__exp" data-i18n="coach.kira.exp">4 years coaching</p>
+            <div class="coach__info">
+              <h3 id="coach-kira">Kira Lane</h3>
+              <p data-i18n="coach.kira.role">Body shaping &amp; weight loss</p>
+              <button type="button" class="coach__pick" aria-pressed="false" aria-describedby="coach-kira"><span data-i18n="trainers.pick">Choose coach</span><svg class="i-go" aria-hidden="true"><use href="#i-arrow"/></svg><svg class="i-on" aria-hidden="true"><use href="#i-check"/></svg></button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Membership -->
+    <section class="section section--cream" id="plans">
+      <div class="wrap">
+        <header class="head" data-reveal>
+          <p class="tag" data-i18n="plans.tag">Membership</p>
+          <h2 data-i18n="plans.title">Stay longer, pay less</h2>
+          <p data-i18n="plans.lead">Full gym access and every group class in all four plans. Prices are in Thai baht.</p>
+        </header>
+
+        <ul class="plans">
+          <li class="plan" data-reveal>
+            <h3 id="plan-m1" data-i18n="plan.m1.name">1 month</h3>
+            <p class="plan__price"><span>฿</span>2,000</p>
+            <p class="plan__per" data-i18n="plan.m1.per">฿2,000 per month</p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.gym">Full gym access</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.classes">All group classes</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.locker">Locker, shower and towel</span></li>
+            </ul>
+            <a class="btn btn--line" href="#contact" data-pick-plan="m1" aria-describedby="plan-m1" data-i18n="plans.pick">Choose plan</a>
+          </li>
+          <li class="plan" data-reveal>
+            <h3 id="plan-m3" data-i18n="plan.m3.name">3 months</h3>
+            <p class="plan__price"><span>฿</span>6,000</p>
+            <p class="plan__per" data-i18n="plan.m3.per">฿2,000 per month</p>
+            <p class="plan__save" data-i18n="plan.m3.badge">Bonus session</p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.all1">Everything in 1 month</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.pt1">1 personal training session</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.assess">Goal and fitness assessment</span></li>
+            </ul>
+            <a class="btn btn--line" href="#contact" data-pick-plan="m3" aria-describedby="plan-m3" data-i18n="plans.pick">Choose plan</a>
+          </li>
+          <li class="plan" data-reveal>
+            <h3 id="plan-m6" data-i18n="plan.m6.name">6 months</h3>
+            <p class="plan__price"><span>฿</span>9,000</p>
+            <p class="plan__per" data-i18n="plan.m6.per">฿1,500 per month</p>
+            <p class="plan__save" data-i18n="plan.m6.badge">Save ฿3,000</p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.all1">Everything in 1 month</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.pt3">3 personal training sessions</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.body">Monthly body composition check</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.freeze14">14 days of membership freeze</span></li>
+            </ul>
+            <a class="btn btn--line" href="#contact" data-pick-plan="m6" aria-describedby="plan-m6" data-i18n="plans.pick">Choose plan</a>
+          </li>
+          <li class="plan plan--best" data-reveal>
+            <p class="plan__flag" data-i18n="plans.best">Best value</p>
+            <h3 id="plan-m12" data-i18n="plan.m12.name">12 months</h3>
+            <p class="plan__price"><span>฿</span>13,000</p>
+            <p class="plan__per" data-i18n="plan.m12.per">about ฿1,083 per month</p>
+            <p class="plan__save" data-i18n="plan.m12.badge">Save ฿11,000</p>
+            <ul class="plan__list">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.all1">Everything in 1 month</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.pt6">6 personal training sessions</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.body">Monthly body composition check</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.freeze30">30 days of membership freeze</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span data-i18n="perk.guest">1 guest pass every month</span></li>
+            </ul>
+            <a class="btn btn--ember" href="#contact" data-pick-plan="m12" aria-describedby="plan-m12"><span data-i18n="plans.pick">Choose plan</span><i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i></a>
+          </li>
+        </ul>
+        <p class="plans__note" data-i18n="plans.note">Savings are compared with paying ฿2,000 month by month.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--ember" id="contact">
+      <div class="wrap contact">
+        <div class="contact__copy" data-reveal>
+          <p class="tag" data-i18n="contact.tag">Contact</p>
+          <h2 data-i18n="contact.title">Leave a request, we will reach out</h2>
+          <p data-i18n="contact.lead">Phone or email, whichever suits you. No payment needed at this step.</p>
+          <ol class="steps">
+            <li><strong data-i18n="contact.step1t">You send the form</strong><span data-i18n="contact.step1">It takes less than a minute.</span></li>
+            <li><strong data-i18n="contact.step2t">We get in touch</strong><span data-i18n="contact.step2">Within one day, to agree on a time.</span></li>
+            <li><strong data-i18n="contact.step3t">You come and train</strong><span data-i18n="contact.step3">Your first day is free.</span></li>
+          </ol>
+        </div>
+
+        <div class="panel" data-reveal>
+          <form id="lead" class="form">
+            <p class="form__hint" data-i18n="form.required">Fields marked * are required.</p>
+            <div class="summary" id="summary" role="group" aria-labelledby="summary-title" tabindex="-1" hidden>
+              <p id="summary-title" data-i18n="form.errorsTitle">Please check these fields:</p>
+              <ul id="summary-list"></ul>
+            </div>
+            <div class="field">
+              <label for="f-name"><span data-i18n="form.name">Your name</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" aria-required="true" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Alex" data-i18n-attr="placeholder:form.namePh" aria-describedby="e-name">
+              <p class="error" id="e-name" hidden></p>
+            </div>
+
+            <fieldset class="switch">
+              <legend data-i18n="form.method">How should we contact you?</legend>
+              <label><input type="radio" name="method" value="phone" checked><span data-i18n="form.phone">Phone</span></label>
+              <label><input type="radio" name="method" value="email"><span data-i18n="form.email">Email</span></label>
+            </fieldset>
+
+            <div class="field" data-method="phone">
+              <label for="f-phone"><span data-i18n="form.phoneLabel">Phone number</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-phone" aria-required="true" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" placeholder="08X XXX XXXX" aria-describedby="e-phone">
+              <p class="error" id="e-phone" hidden></p>
+            </div>
+            <div class="field" data-method="email" hidden>
+              <label for="f-email"><span data-i18n="form.email">Email</span> <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" aria-required="true" name="email" type="email" inputmode="email" autocomplete="email" maxlength="80" placeholder="you@example.com" aria-describedby="e-email">
+              <p class="error" id="e-email" hidden></p>
+            </div>
+
+            <div class="form__row">
+              <div class="field">
+                <label for="f-coach" data-i18n="form.coach">Coach</label>
+                <select id="f-coach" name="coach">
+                  <option value="" data-i18n="form.anyCoach">Any coach</option>
+                  <option value="jake">Jake Miller</option>
+                  <option value="mia">Mia Carter</option>
+                  <option value="arjun">Arjun Rai</option>
+                  <option value="nina">Nina Rossi</option>
+                  <option value="leo">Leo Haddad</option>
+                  <option value="kira">Kira Lane</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-plan" data-i18n="form.plan">Membership</label>
+                <select id="f-plan" name="plan">
+                  <option value="" data-i18n="form.undecided">Not sure yet</option>
+                  <option value="trial" data-i18n="form.trial">Free trial day</option>
+                  <option value="m1" data-i18n="form.m1">1 month — ฿2,000</option>
+                  <option value="m3" data-i18n="form.m3">3 months — ฿6,000</option>
+                  <option value="m6" data-i18n="form.m6">6 months — ฿9,000</option>
+                  <option value="m12" data-i18n="form.m12">12 months — ฿13,000</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-msg"><span data-i18n="form.message">Message</span> <small data-i18n="form.optional">optional</small></label>
+              <textarea id="f-msg" name="message" rows="3" maxlength="500" placeholder="Your goal, preferred time…" data-i18n-attr="placeholder:form.messagePh"></textarea>
+            </div>
+
+            <div class="field">
+              <label class="consent"><input id="f-consent" aria-required="true" name="consent" type="checkbox" aria-describedby="e-consent"><span><span data-i18n="form.consent">I agree to be contacted about my request</span> <span class="req" aria-hidden="true">*</span></span></label>
+              <p class="error" id="e-consent" hidden></p>
+            </div>
+
+            <button class="btn btn--dark btn--block" type="submit" disabled><span data-i18n="form.send">Send request</span><i><svg aria-hidden="true"><use href="#i-arrow"/></svg></i></button>
+            <noscript><p class="error">Please enable JavaScript to send a request.</p></noscript>
+          </form>
+
+          <div class="done" id="done" tabindex="-1" role="status" hidden>
+            <i><svg aria-hidden="true"><use href="#i-check"/></svg></i>
+            <h3 id="done-title"></h3>
+            <p id="done-text"></p>
+            <p class="done__demo" data-i18n="form.demo">This is a portfolio demo: nothing was actually sent or saved.</p>
+            <button class="btn btn--line" type="button" id="again" data-i18n="form.again">Send another request</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div>
+          <a class="logo" href="#top"><svg aria-hidden="true"><use href="#i-logo"/></svg><span>EMBER</span></a>
+          <p data-i18n="footer.about">Strength, Muay Thai and conditioning club.</p>
+        </div>
+        <div>
+          <h3 data-i18n="footer.hours">Opening hours</h3>
+          <p data-i18n="footer.week">Monday – Sunday</p>
+          <p>06:00 – 23:00</p>
+        </div>
+        <div>
+          <h3 data-i18n="footer.visit">Visit us</h3>
+          <p data-i18n="footer.address">88 Ember Lane, Bangkok, Thailand</p>
+        </div>
+        <div>
+          <h3 data-i18n="nav.contact">Contact</h3>
+          <p>+66 00 000 0000</p>
+          <p>hello@ember.example</p>
+        </div>
+      </div>
+      <p class="footer__word" aria-hidden="true">EMBER</p>
+      <p class="footer__note"><span data-i18n="footer.note">Concept website for a portfolio. The club, coaches, contacts and plan details are fictional.</span> <a href="assets/CREDITS.md" data-i18n="footer.credits">Photo credits</a></p>
+    </div>
+  </footer>
+
+  <div class="pickbar" id="pickbar" hidden>
+    <p><span data-i18n="bar.label">Your pick</span><strong id="pickbar-text" aria-live="polite"></strong></p>
+    <a class="btn btn--ember btn--sm" href="#contact" data-i18n="bar.go">Send request</a>
+    <button type="button" id="pickbar-clear" aria-label="Clear selection" data-i18n-attr="aria-label:a11y.clear"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
